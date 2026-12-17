@@ -1,0 +1,8 @@
+{
+  "id": "asky-color-picker",
+  "name": "屏幕取色",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "entry": "rules.json",
+  "tools": []
+}

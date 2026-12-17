@@ -1,0 +1,13 @@
+{
+  "commands": {
+    "colorPicker": {
+      "keyword": "co",
+      "aliases": [
+        "color picker",
+        "colour picker",
+        "eyedropper",
+        "取色"
+      ]
+    }
+  }
+}

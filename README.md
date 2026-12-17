@@ -17,6 +17,8 @@
 
 在启动器输入 `co` 后按回车，从屏幕取色并复制 sRGB HEX 色值。按 Esc 取消。
 
+如果旧版 Asky 已内置屏幕取色，请先升级到插件列表中包含此功能的版本。启用插件后可继续使用原有的关键词和快捷键。
+
 在插件设置中可以修改关键词和快捷键。[规则文件](rules.json) 提供默认关键词和检索别名，Asky 负责原生操作和权限管理。
 
 <a href="#top">返回顶部 ↑</a>
@@ -27,6 +29,8 @@
 In a compatible build of [Asky](https://github.com/Niall-Young/Asky), install and enable **Pick Screen Color** in Settings › Plugins.
 
 Run `co` to sample a screen color and copy its sRGB hex value. Press Esc to cancel.
+
+If your version of Asky has built-in screen color picking, upgrade to a version that lists this plugin before installing it. Your saved keywords and shortcuts apply again when you enable the plugin.
 
 Customize keywords and shortcuts in the plugin settings. The [rules file](rules.json) supplies default keywords and search aliases. Asky handles native actions and permissions.
 
